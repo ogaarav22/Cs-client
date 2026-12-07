@@ -34,7 +34,7 @@
     ]
   },
   "mixins": [
-    "csclient.mixins.json",
+    "csclient.mixin.json",
     {
       "config": "csclient.client.mixins.json",
       "environment": "client"
